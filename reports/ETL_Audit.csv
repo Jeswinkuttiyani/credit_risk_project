@@ -1,0 +1,22 @@
+action,count
+Invalid numeric values: person_age,0
+Invalid numeric values: person_income,0
+Invalid numeric values: person_emp_length,0
+Invalid numeric values: loan_amnt,0
+Invalid numeric values: loan_int_rate,0
+Invalid numeric values: loan_status,0
+Invalid numeric values: loan_percent_income,0
+Invalid numeric values: cb_person_cred_hist_length,0
+Invalid numeric values: loan_term_months,0
+Invalid numeric values: loan_to_income_ratio,0
+Invalid numeric values: other_debt,0
+Invalid numeric values: debt_to_income_ratio,0
+Invalid numeric values: open_accounts,0
+Invalid numeric values: credit_utilization_ratio,0
+Invalid numeric values: past_delinquencies,0
+Exact duplicate rows removed,0
+Age outside 18–100: rows quarantined,5
+Invalid employment durations set missing,2
+Invalid target set missing: loan_grade,0
+Invalid target set missing: loan_status,0
+Invalid target set missing: loan_int_rate,0
