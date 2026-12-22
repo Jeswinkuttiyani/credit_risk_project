@@ -1,4 +1,0 @@
-target,train_rows,test_rows,missing_labels
-loan_grade,26060,6516,0
-loan_int_rate,23568,5893,3115
-loan_status,26060,6516,0

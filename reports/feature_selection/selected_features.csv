@@ -1,0 +1,4 @@
+target,train_rows,test_rows,missing_labels,count,features
+loan_grade,26060,6516,0,7,"person_income, person_emp_length, loan_amnt, loan_to_income_ratio, person_home_ownership, loan_intent, cb_person_default_on_file"
+loan_int_rate,23568,5893,3115,6,"person_income, person_emp_length, loan_amnt, loan_to_income_ratio, person_home_ownership, cb_person_default_on_file"
+loan_status,26060,6516,0,7,"person_income, person_emp_length, loan_amnt, loan_to_income_ratio, person_home_ownership, loan_intent, cb_person_default_on_file"

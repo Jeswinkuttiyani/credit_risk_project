@@ -1,0 +1,25 @@
+target,feature,selected,reason,test,observed_rows,measure,effect,p_value,cutoff
+loan_grade,client_ID,False,Identifier only.,,,,,,
+loan_grade,person_age,False,Did not pass the training association screen.,One-way ANOVA,26060.0,eta squared,0.00029710363381287263,0.2576064904822135,0.0033333333333333335
+loan_grade,person_income,True,Passed the training association screen.,One-way ANOVA,26060.0,eta squared,0.0008972367891363799,0.0006764169723480266,0.0033333333333333335
+loan_grade,person_home_ownership,True,Passed the training association screen.,Chi-square,26060.0,Cramer's V,0.08766910148145292,5.603860322764364e-116,0.0033333333333333335
+loan_grade,person_emp_length,True,Passed the training association screen.,One-way ANOVA,25343.0,eta squared,0.004140760789705462,2.1225246975222248e-20,0.0033333333333333335
+loan_grade,loan_intent,True,Passed the training association screen.,Chi-square,26060.0,Cramer's V,0.023517914592466826,2.552248245200567e-05,0.0033333333333333335
+loan_grade,loan_grade,False,"Prediction target, excluded from every input set.",,,,,,
+loan_grade,loan_amnt,True,Passed the training association screen.,One-way ANOVA,26060.0,eta squared,0.032287625155993496,1.8745812161770887e-181,0.0033333333333333335
+loan_grade,loan_int_rate,False,"Prediction target, excluded from every input set.",,,,,,
+loan_grade,loan_status,False,"Prediction target, excluded from every input set.",,,,,,
+loan_grade,loan_percent_income,False,Pearson r=0.998915 with loan_to_income_ratio. 350 differences beyond rounding. Prefer the ratio verified from loan amount and annual income.,,,,,,
+loan_grade,cb_person_default_on_file,True,Passed the training association screen.,Chi-square,26060.0,Cramer's V,0.6289925506583454,0.0,0.0033333333333333335
+loan_grade,cb_person_cred_hist_length,False,Did not pass the training association screen.,One-way ANOVA,26060.0,eta squared,0.0004140712277141211,0.09505924283361857,0.0033333333333333335
+loan_grade,gender,False,Excluded from prediction inputs for this project to reduce fairness concerns.,,,,,,
+loan_grade,marital_status,False,Excluded from prediction inputs for this project to reduce fairness concerns.,,,,,,
+loan_grade,education_level,False,Did not pass the training association screen.,Chi-square,26060.0,Cramer's V,0.013230044614639183,0.7494357955851529,0.0033333333333333335
+loan_grade,employment_type,False,Did not pass the training association screen.,Chi-square,26060.0,Cramer's V,0.012472606454647196,0.8387541631464626,0.0033333333333333335
+loan_grade,loan_term_months,False,Did not pass the training association screen.,One-way ANOVA,26060.0,eta squared,7.661889220868698e-05,0.9200310750932356,0.0033333333333333335
+loan_grade,loan_to_income_ratio,True,Passed the training association screen.,One-way ANOVA,26060.0,eta squared,0.02168115710901035,3.954287400248702e-120,0.0033333333333333335
+loan_grade,other_debt,False,The data dictionary identifies this amount as simulated.,,,,,,
+loan_grade,debt_to_income_ratio,False,Uses simulated other debt.,,,,,,
+loan_grade,open_accounts,False,Did not pass the training association screen.,One-way ANOVA,26060.0,eta squared,0.00025850326601642415,0.34593633822249686,0.0033333333333333335
+loan_grade,credit_utilization_ratio,False,Did not pass the training association screen.,One-way ANOVA,26060.0,eta squared,0.00027157832886176325,0.31379095785517497,0.0033333333333333335
+loan_grade,past_delinquencies,False,Did not pass the training association screen.,One-way ANOVA,26060.0,eta squared,0.00010611513696354925,0.8377136428471073,0.0033333333333333335

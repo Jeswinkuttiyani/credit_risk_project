@@ -1,0 +1,25 @@
+feature,loan_grade,loan_int_rate,loan_status
+client_ID,Leave out,Leave out,Leave out
+person_age,Leave out,Leave out,Leave out
+person_income,Keep,Keep,Keep
+person_home_ownership,Keep,Keep,Keep
+person_emp_length,Keep,Keep,Keep
+loan_intent,Keep,Leave out,Keep
+loan_grade,Leave out,Leave out,Leave out
+loan_amnt,Keep,Keep,Keep
+loan_int_rate,Leave out,Leave out,Leave out
+loan_status,Leave out,Leave out,Leave out
+loan_percent_income,Leave out,Leave out,Leave out
+cb_person_default_on_file,Keep,Keep,Keep
+cb_person_cred_hist_length,Leave out,Leave out,Leave out
+gender,Leave out,Leave out,Leave out
+marital_status,Leave out,Leave out,Leave out
+education_level,Leave out,Leave out,Leave out
+employment_type,Leave out,Leave out,Leave out
+loan_term_months,Leave out,Leave out,Leave out
+loan_to_income_ratio,Keep,Keep,Keep
+other_debt,Leave out,Leave out,Leave out
+debt_to_income_ratio,Leave out,Leave out,Leave out
+open_accounts,Leave out,Leave out,Leave out
+credit_utilization_ratio,Leave out,Leave out,Leave out
+past_delinquencies,Leave out,Leave out,Leave out

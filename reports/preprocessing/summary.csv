@@ -1,0 +1,4 @@
+target,train_rows,test_rows,selected_inputs,encoded_columns,missing_train_before,missing_test_before,missing_after
+loan_grade,26060,6516,7,16,717,180,0
+loan_int_rate,23568,5893,6,10,677,152,0
+loan_status,26060,6516,7,16,730,167,0

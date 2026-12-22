@@ -1,0 +1,14 @@
+{
+  "target": "loan_grade",
+  "numeric": [
+    "person_income",
+    "person_emp_length",
+    "loan_amnt",
+    "loan_to_income_ratio"
+  ],
+  "categorical": [
+    "person_home_ownership",
+    "loan_intent",
+    "cb_person_default_on_file"
+  ]
+}

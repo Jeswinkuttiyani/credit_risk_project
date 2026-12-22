@@ -1,6 +1,0 @@
-client_ID,person_age,person_income,person_home_ownership,person_emp_length,loan_intent,loan_grade,loan_amnt,loan_int_rate,loan_status,loan_percent_income,cb_person_default_on_file,cb_person_cred_hist_length,gender,marital_status,education_level,employment_type,loan_term_months,loan_to_income_ratio,other_debt,debt_to_income_ratio,open_accounts,credit_utilization_ratio,past_delinquencies
-CUST_00082,144,250000,RENT,4.0,VENTURE,C,4800,13.57,0,0.02,N,3,Male,Married,High School,Full-time,24,0.0192,38659.4135100817,0.173837654040327,4,0.0807666465901021,0
-CUST_00184,144,200000,MORTGAGE,4.0,EDUCATION,B,6000,11.86,0,0.03,N,2,Female,Divorced,Bachelor,Full-time,36,0.03,54873.7577986649,0.304368788993325,1,0.0536720421771367,0
-CUST_00576,123,80004,RENT,2.0,EDUCATION,B,20400,10.25,0,0.25,N,3,Female,Single,High School,Part-time,36,0.254987250637468,21334.0882649477,0.521650020810805,13,0.446131377582201,0
-CUST_00748,123,78000,RENT,7.0,VENTURE,B,20000,,0,0.26,N,4,Male,Single,High School,Full-time,60,0.256410256410256,10946.0459397892,0.396744178715246,7,0.589119993845512,1
-CUST_32298,144,6000000,MORTGAGE,12.0,PERSONAL,C,5000,12.73,0,0.0,N,25,Male,Single,PhD,Self-employed,24,0.0008333333333333,1187998.91446559,0.198833152410932,8,0.850584428530683,0

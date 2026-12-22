@@ -1,0 +1,25 @@
+target,feature,selected,reason,test,observed_rows,measure,effect,p_value,cutoff
+loan_int_rate,client_ID,False,Identifier only.,,,,,,
+loan_int_rate,person_age,False,Did not pass the training association screen.,Spearman,23568.0,rho,0.014084076633975878,0.03060568483117915,0.0033333333333333335
+loan_int_rate,person_income,True,Passed the training association screen.,Spearman,23568.0,rho,-0.02884606386954022,9.46281281804507e-06,0.0033333333333333335
+loan_int_rate,person_home_ownership,True,Passed the training association screen.,One-way ANOVA,23568.0,eta squared,0.020680444591011662,2.0812501925221672e-106,0.0033333333333333335
+loan_int_rate,person_emp_length,True,Passed the training association screen.,Spearman,22891.0,rho,-0.06779363710684327,9.793848535572176e-25,0.0033333333333333335
+loan_int_rate,loan_intent,False,Did not pass the training association screen.,One-way ANOVA,23568.0,eta squared,0.0007143392960153433,0.004816799014713945,0.0033333333333333335
+loan_int_rate,loan_grade,False,"Prediction target, excluded from every input set.",,,,,,
+loan_int_rate,loan_amnt,True,Passed the training association screen.,Spearman,23568.0,rho,0.10689166309161928,7.574906564380247e-61,0.0033333333333333335
+loan_int_rate,loan_int_rate,False,"Prediction target, excluded from every input set.",,,,,,
+loan_int_rate,loan_status,False,"Prediction target, excluded from every input set.",,,,,,
+loan_int_rate,loan_percent_income,False,Pearson r=0.998939 with loan_to_income_ratio. 315 differences beyond rounding. Prefer the ratio verified from loan amount and annual income.,,,,,,
+loan_int_rate,cb_person_default_on_file,True,Passed the training association screen.,One-way ANOVA,23568.0,eta squared,0.2519189889720781,0.0,0.0033333333333333335
+loan_int_rate,cb_person_cred_hist_length,False,Did not pass the training association screen.,Spearman,23568.0,rho,0.013036501994531782,0.04535725922367494,0.0033333333333333335
+loan_int_rate,gender,False,Excluded from prediction inputs for this project to reduce fairness concerns.,,,,,,
+loan_int_rate,marital_status,False,Excluded from prediction inputs for this project to reduce fairness concerns.,,,,,,
+loan_int_rate,education_level,False,Did not pass the training association screen.,One-way ANOVA,23568.0,eta squared,7.557369841872786e-05,0.6190949222573565,0.0033333333333333335
+loan_int_rate,employment_type,False,Did not pass the training association screen.,One-way ANOVA,23568.0,eta squared,0.00022353029800665055,0.15319442255138416,0.0033333333333333335
+loan_int_rate,loan_term_months,False,Did not pass the training association screen.,Spearman,23568.0,rho,0.0032555175203730297,0.6172456800804014,0.0033333333333333335
+loan_int_rate,loan_to_income_ratio,True,Passed the training association screen.,Spearman,23568.0,rho,0.12419773258572706,1.176983422282383e-81,0.0033333333333333335
+loan_int_rate,other_debt,False,The data dictionary identifies this amount as simulated.,,,,,,
+loan_int_rate,debt_to_income_ratio,False,Uses simulated other debt.,,,,,,
+loan_int_rate,open_accounts,False,Did not pass the training association screen.,Spearman,23568.0,rho,-0.006005687757849114,0.356557285736901,0.0033333333333333335
+loan_int_rate,credit_utilization_ratio,False,Did not pass the training association screen.,Spearman,23568.0,rho,-0.008688346607131149,0.18227650822975963,0.0033333333333333335
+loan_int_rate,past_delinquencies,False,Did not pass the training association screen.,Spearman,23568.0,rho,-0.001310886850403156,0.8405147509093652,0.0033333333333333335

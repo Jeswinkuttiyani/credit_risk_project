@@ -1,0 +1,8 @@
+method,first,second,correlation
+pearson,person_age,cb_person_cred_hist_length,0.8768357944848554
+pearson,person_income,other_debt,0.8447680601051158
+pearson,loan_percent_income,loan_to_income_ratio,0.9989326968149622
+pearson,loan_percent_income,debt_to_income_ratio,0.826911070474613
+pearson,loan_to_income_ratio,debt_to_income_ratio,0.8280220951361772
+spearman,person_age,cb_person_cred_hist_length,0.8034660614819907
+spearman,loan_percent_income,loan_to_income_ratio,0.9990465447953008
